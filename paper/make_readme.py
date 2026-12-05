@@ -47,8 +47,12 @@ def splice(readme: str, block: str, anchor: str = "## Problem statement and appr
     block = f"{START}\n{block.rstrip()}\n{END}\n"
     if START in readme:
         return re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n?", lambda _: block, readme, flags=re.S)
-    i = readme.index(anchor)
-    return readme[:i] + block + "\n" + readme[i:]
+    try:
+        i = readme.index(anchor)
+        return readme[:i] + block + "\n" + readme[i:]
+    except ValueError:
+        # Anchor not found: append at end so the script never crashes on a restructured README
+        return readme.rstrip() + "\n\n" + block
 
 
 def main() -> None:
