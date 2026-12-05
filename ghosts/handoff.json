@@ -1,20 +1,20 @@
-{
-  "haunted_files": [
-    {
-      "path": "README.md",
-      "total_changes": 33,
-      "fix_commits": 8
-    },
-    {
-      "path": "paper/sections/results.tex",
-      "total_changes": 14,
-      "fix_commits": 7
-    },
-    {
-      "path": "paper/sections/appendix.tex",
-      "total_changes": 13,
-      "fix_commits": 5
-    }
-  ],
-  "past_story": "Three spirits linger in this repository's shadows. README.md, the gateway, bears thirty-three scars — eight etched by desperate fixes, each a plea for clarity unheeded. The results.tex, fourteen revisions deep, seven born of panic when numbers betrayed the narrative. Appendix.tex, thirteenfold haunted, five times patched when reviewers' knives found gaps no footnote could salve. They whisper: every commit a ghost, every fix a confession. The repo remembers what the authors forgot."
+﻿{
+    "haunted_files":  [
+                          {
+                              "path":  "README.md",
+                              "fix_commits":  8,
+                              "total_changes":  33
+                          },
+                          {
+                              "path":  "paper/sections/results.tex",
+                              "fix_commits":  7,
+                              "total_changes":  14
+                          },
+                          {
+                              "path":  "paper/sections/appendix.tex",
+                              "fix_commits":  5,
+                              "total_changes":  13
+                          }
+                      ],
+    "past_story":  "The chain of commits rattles. README.md, thirty-three times rewritten, eight times exorcised of bugs -- each edit a ghost refusing to rest. The results.tex whispers of seven fixes, numbers that would not settle. Appendix.tex, thirteen revisions, five banishings -- supplementary, they called it, yet it haunts the build. Three specters bound to this repo, forever revising, forever returning. God save us from the next rebase."
 }
