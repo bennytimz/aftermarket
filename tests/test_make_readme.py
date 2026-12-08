@@ -39,3 +39,14 @@ def test_splice_inserts_once_then_replaces():
     twice = mr.splice(once, "## Stage 2\nv2")
     assert once.index(mr.START) < once.index("## Problem statement")
     assert twice.count(mr.START) == 1 and "v2" in twice and "v1" not in twice
+
+
+def test_splice_missing_anchor_appends():
+    # README without the anchor should not crash; block is appended at the end
+    r = "# T\n\nSome other section\nbody\n"
+    out = mr.splice(r, "## Stage 2\ncontent")
+    assert mr.START in out and mr.END in out
+    assert out.endswith(mr.END + "\n")
+    # running again should replace, not duplicate
+    out2 = mr.splice(out, "## Stage 2\nnew")
+    assert out2.count(mr.START) == 1 and "new" in out2 and "content" not in out2
